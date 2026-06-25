@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="memberi" directorySegmentName="seg_0" id="AD97F05C-C394-E24E-A5AB-60221553028B">
+<createdBy>User</createdBy>
+<createdTime>2026-06-25 06:58:53 UTC</createdTime>
+<ownerDesignName>Pemilihan_Dosen_Terbaik</ownerDesignName>
+<engineerTo>
+<item key="97196E30-8A95-5CBF-3372-C733A6A59D0A" value="true"/>
+</engineerTo>
+<sourcePk>2A94181E-B474-530F-5AB7-0EC17B5F3DBF</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>AAA19C24-B39B-33B7-BD4E-9DF746145D8C</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>F5F7D3BF-0548-665E-2AD9-CC75FDBBD198</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

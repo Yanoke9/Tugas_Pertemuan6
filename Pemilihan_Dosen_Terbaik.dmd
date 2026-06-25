@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="Pemilihan_Dosen_Terbaik" id="312D05DB-5325-EFE8-E6EF-E34CAB35AD4E" version="3.5">
+<createdBy>User</createdBy>
+<createdTime>2026-06-25 06:07:40 UTC</createdTime>
+<ownerDesignName>Pemilihan_Dosen_Terbaik</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>312D05DB-5325-EFE8-E6EF-E34CAB35AD4E</designId>
+</OSDM_Design>

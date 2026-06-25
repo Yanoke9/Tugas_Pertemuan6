@@ -1,0 +1,139 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="AAA19C24-B39B-33B7-BD4E-9DF746145D8C" name="Mahasiswa">
+<createdBy>User</createdBy>
+<createdTime>2026-06-25 06:23:47 UTC</createdTime>
+<ownerDesignName>Pemilihan_Dosen_Terbaik</ownerDesignName>
+<engineerTo>
+<item key="97196E30-8A95-5CBF-3372-C733A6A59D0A" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="nim" id="89EDC509-2425-3F0F-BDD1-FB1407199D2D">
+<createdBy>User</createdBy>
+<createdTime>2026-06-25 06:24:19 UTC</createdTime>
+<ownerDesignName>Pemilihan_Dosen_Terbaik</ownerDesignName>
+<engineerTo>
+<item key="97196E30-8A95-5CBF-3372-C733A6A59D0A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>8 CHAR</dataTypeSize>
+<ownDataTypeParameters>8 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nama" id="821DE443-BA98-E55A-DD2E-5E78095B14E2">
+<createdBy>User</createdBy>
+<createdTime>2026-06-25 06:24:45 UTC</createdTime>
+<ownerDesignName>Pemilihan_Dosen_Terbaik</ownerDesignName>
+<engineerTo>
+<item key="97196E30-8A95-5CBF-3372-C733A6A59D0A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_jurusan" id="DCEBB95D-6519-A283-B9FF-B958BC3CBF10">
+<createdBy>User</createdBy>
+<createdTime>2026-06-25 06:25:06 UTC</createdTime>
+<ownerDesignName>Pemilihan_Dosen_Terbaik</ownerDesignName>
+<engineerTo>
+<item key="97196E30-8A95-5CBF-3372-C733A6A59D0A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="no_hp" id="559F7B93-40B0-D6E2-2C5D-897D6CBB6AE2">
+<createdBy>User</createdBy>
+<createdTime>2026-06-25 06:26:07 UTC</createdTime>
+<ownerDesignName>Pemilihan_Dosen_Terbaik</ownerDesignName>
+<engineerTo>
+<item key="97196E30-8A95-5CBF-3372-C733A6A59D0A" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12 CHAR</dataTypeSize>
+<ownDataTypeParameters>12 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="email" id="3F48E895-999A-D77B-B564-0FE2C62277C6">
+<createdBy>User</createdBy>
+<createdTime>2026-06-25 06:27:13 UTC</createdTime>
+<ownerDesignName>Pemilihan_Dosen_Terbaik</ownerDesignName>
+<engineerTo>
+<item key="97196E30-8A95-5CBF-3372-C733A6A59D0A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="alamat" id="96DEDEA5-6217-7F80-4927-EF74D3580D7C">
+<createdBy>User</createdBy>
+<createdTime>2026-06-25 06:28:09 UTC</createdTime>
+<ownerDesignName>Pemilihan_Dosen_Terbaik</ownerDesignName>
+<engineerTo>
+<item key="97196E30-8A95-5CBF-3372-C733A6A59D0A" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT040</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_jurusan1" id="3435D1A3-5435-AFE9-F913-0D66515521C3">
+<createdBy>User</createdBy>
+<createdTime>2026-06-25 07:11:35 UTC</createdTime>
+<generatorID>CB9F64B1-533B-6080-356E-A9BD4ACED719</generatorID>
+<ownerDesignName>Pemilihan_Dosen_Terbaik</ownerDesignName>
+<engineerTo>
+<item key="97196E30-8A95-5CBF-3372-C733A6A59D0A" value="true"/>
+</engineerTo>
+<referedAttribute>910E67ED-AAF7-9498-13A9-53CA8731BCD2</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="2A94181E-B474-530F-5AB7-0EC17B5F3DBF" name="Mahasiswa PK">
+<createdBy>User</createdBy>
+<createdTime>2026-06-25 06:24:40 UTC</createdTime>
+<ownerDesignName>Pemilihan_Dosen_Terbaik</ownerDesignName>
+<engineerTo>
+<item key="97196E30-8A95-5CBF-3372-C733A6A59D0A" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>89EDC509-2425-3F0F-BDD1-FB1407199D2D</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="A9E649CF-0831-146C-3B26-E74BD69707C6" name="Mahasiswa Unique">
+<createdBy>User</createdBy>
+<createdTime>2026-06-25 07:14:52 UTC</createdTime>
+<ownerDesignName>Pemilihan_Dosen_Terbaik</ownerDesignName>
+<engineerTo>
+<item key="97196E30-8A95-5CBF-3372-C733A6A59D0A" value="true"/>
+</engineerTo>
+<newElementsIDs>89EDC509-2425-3F0F-BDD1-FB1407199D2D,559F7B93-40B0-D6E2-2C5D-897D6CBB6AE2,3F48E895-999A-D77B-B564-0FE2C62277C6</newElementsIDs>
+<usedAttributes>
+<attributeRef>89EDC509-2425-3F0F-BDD1-FB1407199D2D</attributeRef>
+<attributeRef>559F7B93-40B0-D6E2-2C5D-897D6CBB6AE2</attributeRef>
+<attributeRef>3F48E895-999A-D77B-B564-0FE2C62277C6</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
