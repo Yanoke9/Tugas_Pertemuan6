@@ -72,8 +72,9 @@
 <createdBy>User</createdBy>
 <createdTime>2026-06-25 06:08:50 UTC</createdTime>
 <ownerDesignName>Pemilihan_Dosen_Terbaik</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
 <engineerTo>
-<item key="97196E30-8A95-5CBF-3372-C733A6A59D0A" value="true"/>
+<item key="97196E30-8A95-5CBF-3372-C733A6A59D0A" value="false"/>
 </engineerTo>
 <pk>true</pk>
 <usedAttributes>

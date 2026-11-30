@@ -27,30 +27,6 @@
 <logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="id_dosen" id="5BD71D07-0721-8BEE-962E-4AB12EB7F596">
-<createdBy>User</createdBy>
-<createdTime>2026-06-25 06:32:18 UTC</createdTime>
-<ownerDesignName>Pemilihan_Dosen_Terbaik</ownerDesignName>
-<engineerTo>
-<item key="97196E30-8A95-5CBF-3372-C733A6A59D0A" value="true"/>
-</engineerTo>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
-</Attribute>
-<Attribute name="nim_mahasiswa" id="714FBF05-DE43-7EBA-61AD-D1185D4DFEF5">
-<createdBy>User</createdBy>
-<createdTime>2026-06-25 06:34:56 UTC</createdTime>
-<ownerDesignName>Pemilihan_Dosen_Terbaik</ownerDesignName>
-<engineerTo>
-<item key="97196E30-8A95-5CBF-3372-C733A6A59D0A" value="true"/>
-</engineerTo>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
-</Attribute>
 <Attribute name="tgl_penilaian" id="A9118AF6-3D1B-3DEF-3EC6-649818FD3F76">
 <createdBy>User</createdBy>
 <createdTime>2026-06-25 06:35:41 UTC</createdTime>
@@ -61,66 +37,6 @@
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT007</logicalDatatype>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
-</Attribute>
-<Attribute name="id_cara_mengajar" id="9473B4FF-2771-5080-7BE6-4A34EC657E08">
-<createdBy>User</createdBy>
-<createdTime>2026-06-25 06:36:12 UTC</createdTime>
-<ownerDesignName>Pemilihan_Dosen_Terbaik</ownerDesignName>
-<engineerTo>
-<item key="97196E30-8A95-5CBF-3372-C733A6A59D0A" value="true"/>
-</engineerTo>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
-</Attribute>
-<Attribute name="id_tingkat_keramahan" id="C4BF206F-2F51-2939-A5F1-345F0AC6A05B">
-<createdBy>User</createdBy>
-<createdTime>2026-06-25 06:37:09 UTC</createdTime>
-<ownerDesignName>Pemilihan_Dosen_Terbaik</ownerDesignName>
-<engineerTo>
-<item key="97196E30-8A95-5CBF-3372-C733A6A59D0A" value="true"/>
-</engineerTo>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
-</Attribute>
-<Attribute name="id_pemberian_tugas" id="09E6F78B-87DD-3320-E20F-2CA9F5F88427">
-<createdBy>User</createdBy>
-<createdTime>2026-06-25 06:37:28 UTC</createdTime>
-<ownerDesignName>Pemilihan_Dosen_Terbaik</ownerDesignName>
-<engineerTo>
-<item key="97196E30-8A95-5CBF-3372-C733A6A59D0A" value="true"/>
-</engineerTo>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
-</Attribute>
-<Attribute name="id_kehadiran" id="E57D49BB-FFA3-F0D9-0CF5-3DA1ABB78DB6">
-<createdBy>User</createdBy>
-<createdTime>2026-06-25 06:37:48 UTC</createdTime>
-<ownerDesignName>Pemilihan_Dosen_Terbaik</ownerDesignName>
-<engineerTo>
-<item key="97196E30-8A95-5CBF-3372-C733A6A59D0A" value="true"/>
-</engineerTo>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
-</Attribute>
-<Attribute name="total_nilai" id="D2A4A097-C3A7-B69B-5FAA-A0F951634508">
-<createdBy>User</createdBy>
-<createdTime>2026-06-25 06:39:07 UTC</createdTime>
-<ownerDesignName>Pemilihan_Dosen_Terbaik</ownerDesignName>
-<engineerTo>
-<item key="97196E30-8A95-5CBF-3372-C733A6A59D0A" value="true"/>
-</engineerTo>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="nim" id="F483F64A-E64B-FC0E-581D-603DDB18177B">
@@ -136,7 +52,7 @@
 <use>1</use>
 <logicalDatatype>LOGDT025</logicalDatatype>
 <dataTypeSize>8 CHAR</dataTypeSize>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<ownDataTypeParameters>8 CHAR,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="id_dosen1" id="BA6B62C6-5672-ABC1-3F50-F7A864E0083F">
 <createdBy>User</createdBy>
@@ -194,15 +110,43 @@
 <logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="id_kehadiran1" id="0A174695-0821-AD13-E29B-C055E010BEB4">
+<Attribute name="id_kehadiran" id="5B7D7F70-DDCD-5865-E724-CB7E33BF5656">
 <createdBy>User</createdBy>
-<createdTime>2026-06-25 07:09:25 UTC</createdTime>
-<generatorID>8F5546FF-3026-0858-A06B-D2A0A89752FF</generatorID>
+<createdTime>2026-07-06 03:58:37 UTC</createdTime>
+<generatorID>570AFC52-A46F-0973-41B6-81C33FD4708E</generatorID>
 <ownerDesignName>Pemilihan_Dosen_Terbaik</ownerDesignName>
 <engineerTo>
 <item key="97196E30-8A95-5CBF-3372-C733A6A59D0A" value="true"/>
 </engineerTo>
 <referedAttribute>A7BE5C43-F44F-3B69-36F6-C4B5678BFD27</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_thn_akademik" id="06CE10B1-9CBC-32D2-A255-EFAD18A46ED4">
+<createdBy>User</createdBy>
+<createdTime>2026-07-06 04:00:25 UTC</createdTime>
+<generatorID>A98CD126-544E-D39A-E7C1-FBCEA2C36BD8</generatorID>
+<ownerDesignName>Pemilihan_Dosen_Terbaik</ownerDesignName>
+<engineerTo>
+<item key="97196E30-8A95-5CBF-3372-C733A6A59D0A" value="true"/>
+</engineerTo>
+<referedAttribute>76CECABB-C824-066B-B245-D3FDB390A2D3</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_bobot" id="31A12A10-0121-A532-E29F-EE41A1530A17">
+<createdBy>User</createdBy>
+<createdTime>2026-07-15 01:14:23 UTC</createdTime>
+<generatorID>5ACBEB06-A5E0-6998-5970-1384786B6B19</generatorID>
+<ownerDesignName>Pemilihan_Dosen_Terbaik</ownerDesignName>
+<engineerTo>
+<item key="97196E30-8A95-5CBF-3372-C733A6A59D0A" value="true"/>
+</engineerTo>
+<referedAttribute>29366AE2-0128-8E8E-813F-A8D28C628EBB</referedAttribute>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT011</logicalDatatype>
@@ -214,8 +158,9 @@
 <createdBy>User</createdBy>
 <createdTime>2026-06-25 06:32:17 UTC</createdTime>
 <ownerDesignName>Pemilihan_Dosen_Terbaik</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
 <engineerTo>
-<item key="97196E30-8A95-5CBF-3372-C733A6A59D0A" value="true"/>
+<item key="97196E30-8A95-5CBF-3372-C733A6A59D0A" value="false"/>
 </engineerTo>
 <pk>true</pk>
 <newElementsIDs>2C4B5641-67C3-3374-9A04-1FA2B03BDA69</newElementsIDs>
@@ -230,11 +175,9 @@
 <engineerTo>
 <item key="97196E30-8A95-5CBF-3372-C733A6A59D0A" value="true"/>
 </engineerTo>
-<newElementsIDs>714FBF05-DE43-7EBA-61AD-D1185D4DFEF5,2C4B5641-67C3-3374-9A04-1FA2B03BDA69,5BD71D07-0721-8BEE-962E-4AB12EB7F596</newElementsIDs>
+<newElementsIDs>2C4B5641-67C3-3374-9A04-1FA2B03BDA69</newElementsIDs>
 <usedAttributes>
-<attributeRef>714FBF05-DE43-7EBA-61AD-D1185D4DFEF5</attributeRef>
 <attributeRef>2C4B5641-67C3-3374-9A04-1FA2B03BDA69</attributeRef>
-<attributeRef>5BD71D07-0721-8BEE-962E-4AB12EB7F596</attributeRef>
 </usedAttributes>
 </identifier>
 </identifiers>

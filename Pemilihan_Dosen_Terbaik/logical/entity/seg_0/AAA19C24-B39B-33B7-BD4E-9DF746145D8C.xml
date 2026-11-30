@@ -93,15 +93,15 @@
 <logicalDatatype>LOGDT040</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="id_jurusan1" id="3435D1A3-5435-AFE9-F913-0D66515521C3">
+<Attribute name="id_jurusan1" id="EB803ED2-33B1-0125-C8A8-30448B1D7788">
 <createdBy>User</createdBy>
-<createdTime>2026-06-25 07:11:35 UTC</createdTime>
-<generatorID>CB9F64B1-533B-6080-356E-A9BD4ACED719</generatorID>
+<createdTime>2026-07-06 03:49:59 UTC</createdTime>
+<generatorID>D0980076-AD43-FE41-0EA2-EEC561E98CC8</generatorID>
 <ownerDesignName>Pemilihan_Dosen_Terbaik</ownerDesignName>
 <engineerTo>
 <item key="97196E30-8A95-5CBF-3372-C733A6A59D0A" value="true"/>
 </engineerTo>
-<referedAttribute>910E67ED-AAF7-9498-13A9-53CA8731BCD2</referedAttribute>
+<referedAttribute>7822793B-D6DF-0BE9-972E-3F3B56A5C4C6</referedAttribute>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT011</logicalDatatype>
@@ -113,8 +113,9 @@
 <createdBy>User</createdBy>
 <createdTime>2026-06-25 06:24:40 UTC</createdTime>
 <ownerDesignName>Pemilihan_Dosen_Terbaik</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
 <engineerTo>
-<item key="97196E30-8A95-5CBF-3372-C733A6A59D0A" value="true"/>
+<item key="97196E30-8A95-5CBF-3372-C733A6A59D0A" value="false"/>
 </engineerTo>
 <pk>true</pk>
 <usedAttributes>
@@ -125,8 +126,9 @@
 <createdBy>User</createdBy>
 <createdTime>2026-06-25 07:14:52 UTC</createdTime>
 <ownerDesignName>Pemilihan_Dosen_Terbaik</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
 <engineerTo>
-<item key="97196E30-8A95-5CBF-3372-C733A6A59D0A" value="true"/>
+<item key="97196E30-8A95-5CBF-3372-C733A6A59D0A" value="false"/>
 </engineerTo>
 <newElementsIDs>89EDC509-2425-3F0F-BDD1-FB1407199D2D,559F7B93-40B0-D6E2-2C5D-897D6CBB6AE2,3F48E895-999A-D77B-B564-0FE2C62277C6</newElementsIDs>
 <usedAttributes>
